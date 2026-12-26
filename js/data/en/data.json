@@ -171,7 +171,19 @@
          "title":"Courses and Specializations",
          "grid":
          [   
+            {
+               "title":"Applying Artificial Intelligence in Project Management",
+               "description":"USP - 2027 (duration 10 hours)"
+            },
+            {
+               "title":"Carbon Market and Nature-Based Solutions",
+               "description":"USP - 2027 (duration 10 hours)"
+            },
                         {
+               "title":"Python for Data Analysis",
+               "description":"USP - 2027 (duration 10 hours)"
+            },
+            {
                "title":"Growth Intelligence: Strategy for Growth with Data, AI and Experimentation",
                "description":"USP - 2026 (duration 10 hours)"
             },
@@ -273,12 +285,12 @@
          "title":"Professional Experience",
          "grid":[
             {
-               "title":"In-Haus Industrial - Grupo GPS - mar/2026 to out/2026<br/>Position: Systems Specialist",
+               "title":"In-Haus Industrial - Grupo GPS - mar/2026 to oct/2026<br/>Position: Systems Specialist",
                "description":"<b>Responsibilities: </b> Fullstack development for facilities solutions. The main project was an application for kanban control, production appointment and electronic menu for industrial kitchens in React, Tauri (Rust), NodeJS, SSE, Azure with support for Windows, Linux, Android TV, Android APK and Raspberry.",
                "link":"https://gpssa.com.br/"
             },
             {
-               "title":"Whirlpool S.A. - dez/2025 to mar/2026<br/>Position: Analyst, Information System",
+               "title":"Whirlpool S.A. - dec/2025 to mar/2026<br/>Position: Analyst, Information System",
                "description":"<b>Responsibilities: </b> VTEX, React, NodeJS, AWS online store development for brands Consul, Brastemp, KitchenAid and Compra Certa.",
                "link":"https://whirlpool.com.br/"
             },

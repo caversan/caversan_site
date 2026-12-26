@@ -172,6 +172,18 @@
          "title":"Cursos e especializações",
          "grid":[
             {
+               "title":"Aplicando Inteligência Artificial na Gestão de Projetos",
+               "description":"USP - 2027 (duração 10 horas)"
+            },
+            {
+               "title":"Mercado de Carbono e Soluções Baseadas na Natureza",
+               "description":"USP - 2027 (duração 10 horas)"
+            },
+                        {
+               "title":"Python para Análise de Dados",
+               "description":"USP - 2027 (duração 10 horas)"
+            },
+            {
                "title":"Growth Intelligence: Estratégia de Crescimento com Dados, IA e Experimentação",
                "description":"USP - 2026 (duração 10 horas)"
             },
